@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": false,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "skipLibCheck": true,
+    "lib": ["ES2017"],
+    "types": ["jest", "node"],
+    "baseUrl": "..",
+    "paths": {
+      "@/*": ["miniprogram/*"]
+    }
+  },
+  "include": ["./**/*.ts", "../miniprogram/**/*.ts"],
+  "exclude": ["../node_modules"]
+}

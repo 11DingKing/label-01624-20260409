@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "lib": ["ES2017", "DOM"],
+    "typeRoots": ["./typings"],
+    "baseUrl": "."
+  },
+  "include": [
+    "game.ts",
+    "game_logic/**/*.ts",
+    "js/**/*.ts",
+    "utils/**/*.ts",
+    "typings/**/*.d.ts"
+  ],
+  "exclude": ["node_modules", "tests"]
+}
